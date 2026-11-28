@@ -18,12 +18,62 @@ const SECTIONS = ["About", "News", "Publications", "Research", "Teaching", "Cont
 const PUBS = [
   {
     status: "accepted",
+    authors: ["S. A. Adeniji", "G. C. Obasi", "C.-V. Ntwali", "A. M. Iorumbur", "C. Raymond", "L. Uwimana", "A. T. Issah"],
+    title: "Investigating White Blood Cells as a Source of False-Positive Malaria Parasite Detection in African Blood-Smear Images",
+    venue: "MIRASOL Workshop, MICCAI",
+    location: "Strasbourg, France",
+    date: "2026",
+    links: [
+      { label: "Paper", href: "https://papers.miccai.org/miccai-2026-sat/paper/MIRASOL_018.pdf", type: "paper" },
+      { label: "arXiv", href: "https://arxiv.org/abs/2609.29663", type: "arxiv" },
+    ],
+  },
+  {
+    status: "accepted",
+    authors: ["A. T. Issah", "C. Mukamakuza"],
+    title: "CoSWA-YOLOv12: Scale-Invariant Tiny Object Detection and Segmentation of Malaria Parasites",
+    venue: "MIRASOL Workshop, MICCAI",
+    location: "Strasbourg, France",
+    date: "2026",
+    links: [
+      { label: "Paper", href: "https://papers.miccai.org/miccai-2026-sat/paper/MIRASOL_102.pdf", type: "paper" },
+      { label: "arXiv", href: "https://arxiv.org/abs/2609.29527", type: "arxiv" },
+    ],
+  },
+  {
+    status: "accepted",
+    authors: ["B. L. Atabonfack", "Z. K. Nfo", "A. T. Issah", "T. Olusuyi", "C. Ingabire", "M. H. A. Baaki", "M. Deku", "A. A. Zubair", "A. Anas", "C. Raymond", "M. Adewole", "U. C. Anazodo"],
+    title: "From Manuals to Maintenance: Fine-Tuning MedGemma for Multi-Modal Imaging System Support in Low-Resource Settings",
+    venue: "AFRICAI Workshop, MICCAI",
+    location: "Strasbourg, France",
+    date: "2026",
+    links: [
+      { label: "Paper", href: "https://papers.miccai.org/miccai-2026-sat/paper/AFRICAI_015.pdf", type: "paper" },
+      { label: "arXiv", href: "https://arxiv.org/abs/2608.08896", type: "arxiv" },
+    ],
+  },
+  {
+    status: "accepted",
+    authors: ["I. Seidu", "A. T. Issah", "C. B. Delahunt", "C. Mukamakuza"],
+    title: "On-Device Multi-Species Malaria Detection with Uncertainty-Calibrated Slide-Level Aggregation",
+    venue: "AMAI Workshop, MICCAI",
+    location: "Strasbourg, France",
+    date: "2026",
+    links: [
+      { label: "Paper", href: "https://papers.miccai.org/miccai-2026-sat/paper/AMAI_013.pdf", type: "paper" },
+      { label: "arXiv", href: "https://arxiv.org/abs/2608.08566", type: "arxiv" },
+    ],
+  },
+  {
+    status: "accepted",
     authors: ["A. T. Issah", "C. B. Delahunt", "C. Mukamakuza"],
     title: "SGMCE: Segment-Grounded Morphological Concept Explanation for Malaria Parasite Species Identification in Thick Blood Smears",
     venue: "Medical Image Understanding and Analysis (MIUA)",
     location: "Dublin, Ireland",
     date: "2026",
-    links: [],
+    links: [
+      { label: "arXiv", href: "https://arxiv.org/abs/2607.16324", type: "arxiv" },
+    ],
   },
   {
     status: "accepted",
@@ -73,7 +123,10 @@ const PUBS = [
 ];
 
 const NEWS = [
-  { date: "Jun 2026", text: "Paper accepted for oral presentation at MIUA 2026 Conference in Dublin, Ireland.", latest: true },
+  { date: "Aug 2026", text: "Two papers accepted at MIRASOL Workshop, MICCAI 2026 in Strasbourg, France.", latest: true },
+  { date: "Jul 2026", text: "Paper accepted at AFRICAI Workshop, MICCAI 2026 in Strasbourg, France." },
+  { date: "Jul 2026", text: "Paper accepted at AMAI Workshop, MICCAI 2026 in Strasbourg, France." },
+  { date: "Jun 2026", text: "Paper accepted for oral presentation at MIUA 2026 Conference in Dublin, Ireland." },
   { date: "Jun 2026", text: "Awarded a travel grant to attend the MIUA 2026 Conference in Dublin, Ireland." },
   { date: "Jun 2026", text: "Paper accepted at Medical Image Understanding and Analysis (MIUA) 2026 Conference in Dublin, Ireland." },
   { date: "Jun 2026", text: "Joined Zipline International Inc. as a Machine Learning Engineer on the Perception team, working on droid autonomy." },
@@ -322,7 +375,7 @@ function About() {
             I am a Machine Learning Engineer on the Perception team at Zipline International Inc., where I work on droid autonomy. Previously, I was a Research Associate in the AI Healthcare Research Laboratory at Carnegie Mellon University Africa, where I completed my M.S. in Engineering Artificial Intelligence (CQPA 3.64 / 4.00) in May 2025. I hold a B.S. in Computer Science from the University for Development Studies (CGPA 4.43 / 5.00).
           </p>
           <p style={{ margin: "0 0 16px" }}>
-            My work lies at the intersection of <span style={{ color: TEXT, fontWeight: 600 }}>artificial intelligence and healthcare</span>, with a focus on medical imaging. I develop computer vision and deep learning methods for complex, high-dimensional medical data — building robust, interpretable diagnostic tools.
+            My work lies at the intersection of <span style={{ color: TEXT, fontWeight: 600 }}>artificial intelligence and healthcare</span>, with a focus on medical imaging. I develop computer vision and deep learning methods for complex, high-dimensional medical data to build robust, interpretable diagnostic tools.
           </p>
           <p style={{ margin: 0 }}>
             I am especially drawn to research that bridges advances in AI with practical clinical deployment, emphasizing <span style={{ color: TEXT, fontWeight: 600 }}>solutions that scale to low-resource healthcare environments</span>. I am currently applying to PhD programs for Fall 2026.
